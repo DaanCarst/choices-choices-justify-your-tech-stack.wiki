@@ -10,4 +10,4 @@ Ik heb gekozen om hygraph te gebruiken omdat ik veel verschillende headless CMS 
 
 ### Nadelen Hygraph
 
-* Hygraph heeft niet veel video's waarin de website wordt uitgelegd waarmee je meer zou kunnen leren over de website
+* Hygraph heeft niet veel video's waarin de website wordt uitgelegd waarmee je meer zou kunnen leren over de website en de mogelijke functies.
