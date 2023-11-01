@@ -1,0 +1,2 @@
+Op 1 November heb ik een presentatie gehouden waarin ik liet zien wat ik heb geleerd over Gatsby en Hygraph, in deze presentatie stonden meerdere plus en minpunten die ik eerder in deze repo heb behandeld. Deze presentatie heb ik gehouden tegenover Joost en andere studenten die weer een andere tech stack hebben, tusen deze studenten zaten ook andere studenten van mijn groep die ik hiermee dus heb kunnen laten zien wat mijn voortgang was.<br>
+[Presentatie (1).pdf](https://github.com/DaanCarst/choices-choices-justify-your-tech-stack/files/13231055/Presentatie.1.pdf)
